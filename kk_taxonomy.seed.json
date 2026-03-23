@@ -1,0 +1,121 @@
+{
+  "book_title": "宝贵的人生建议",
+  "rules": [
+    "优先按建议的核心意图分类，而不是按表面词汇分类。",
+    "每条建议只选择一个最主要的主类别和一个子类别。",
+    "如果建议同时涉及内在心态与外在行动，优先判断作者更强调哪一面。",
+    "如果建议强调人与人互动，优先放入关系与沟通相关类别。",
+    "如果建议强调长期积累、学习、训练，优先放入成长学习相关类别。",
+    "无法完全匹配时，放入最接近的类别，不要留空。"
+  ],
+  "categories": [
+    {
+      "name": "自我认知",
+      "description": "关于认识自己、边界感、价值排序与人生方向。",
+      "subcategories": [
+        { "name": "价值判断", "description": "如何判断什么值得追求、什么更重要。" },
+        { "name": "身份与边界", "description": "关于自我定位、边界感和不盲从。" },
+        { "name": "长期方向", "description": "关于人生目标、长期愿景与选择方向。" }
+      ]
+    },
+    {
+      "name": "成长学习",
+      "description": "关于学习、练习、经验积累和技能提升。",
+      "subcategories": [
+        { "name": "自我投资", "description": "上课、训练、投入资源提升自己。" },
+        { "name": "学习方法", "description": "关于学习路径、思考方法和记忆方式。" },
+        { "name": "长期进步", "description": "通过持续练习和积累获得成长。" }
+      ]
+    },
+    {
+      "name": "行动执行",
+      "description": "关于开始行动、推进事情、克服拖延和完成任务。",
+      "subcategories": [
+        { "name": "立即去做", "description": "强调尽快开始，而不是空想。" },
+        { "name": "拆解推进", "description": "通过分解和步骤推进复杂问题。" },
+        { "name": "复盘修正", "description": "在行动中调整、试错、优化。" }
+      ]
+    },
+    {
+      "name": "情绪心态",
+      "description": "关于乐观、耐心、感恩、韧性和情绪处理。",
+      "subcategories": [
+        { "name": "乐观与希望", "description": "维持积极心态和向前的信念。" },
+        { "name": "耐心与韧性", "description": "在困难和长期过程中保持稳定。" },
+        { "name": "感恩与善意", "description": "强调善良、感恩和正向待人。" }
+      ]
+    },
+    {
+      "name": "关系沟通",
+      "description": "关于交友、合作、冲突处理、表达和倾听。",
+      "subcategories": [
+        { "name": "相处之道", "description": "如何与人建立健康关系。" },
+        { "name": "表达与倾听", "description": "如何说话、提问、沟通、倾听。" },
+        { "name": "冲突处理", "description": "处理批评、分歧、争执与误解。" }
+      ]
+    },
+    {
+      "name": "工作创造",
+      "description": "关于创造价值、做事标准、职业态度与作品意识。",
+      "subcategories": [
+        { "name": "创造与替代", "description": "以作品和创造回应世界。" },
+        { "name": "专业标准", "description": "做事认真、讲究、追求质量。" },
+        { "name": "职业选择", "description": "关于工作意义、职业路径与贡献。" }
+      ]
+    },
+    {
+      "name": "时间精力",
+      "description": "关于注意力分配、节奏管理和有限资源配置。",
+      "subcategories": [
+        { "name": "专注取舍", "description": "集中资源到重要事情上。" },
+        { "name": "节奏安排", "description": "安排时间、管理负荷与恢复。" },
+        { "name": "持续性", "description": "如何以可持续方式长期前进。" }
+      ]
+    },
+    {
+      "name": "决策选择",
+      "description": "关于判断、风险、选择与应对不确定性。",
+      "subcategories": [
+        { "name": "风险意识", "description": "预留冗余、降低损失、提前防范。" },
+        { "name": "判断方法", "description": "如何比较、推理和做决定。" },
+        { "name": "机会取舍", "description": "面对多个选项时的取舍策略。" }
+      ]
+    },
+    {
+      "name": "财富与消费",
+      "description": "关于金钱、投资、消费习惯和资源回报。",
+      "subcategories": [
+        { "name": "花钱原则", "description": "如何花钱更值、更有效。" },
+        { "name": "投资回报", "description": "强调投入与长期回报的关系。" },
+        { "name": "节制与节俭", "description": "避免浪费和冲动消费。" }
+      ]
+    },
+    {
+      "name": "健康生活",
+      "description": "关于身体、习惯、睡眠、饮食和生活方式。",
+      "subcategories": [
+        { "name": "身体保养", "description": "维护身体与精力状态。" },
+        { "name": "习惯养成", "description": "建立长期有益的生活习惯。" },
+        { "name": "生活节律", "description": "关于作息、休息和日常稳定性。" }
+      ]
+    },
+    {
+      "name": "审美与品味",
+      "description": "关于品味、简洁、选择质量和生活感受力。",
+      "subcategories": [
+        { "name": "品质判断", "description": "辨别好的作品、好的选择和好的标准。" },
+        { "name": "简洁之美", "description": "偏向简洁、清晰、克制的建议。" },
+        { "name": "体验感受", "description": "关于感受、欣赏和审美经验。" }
+      ]
+    },
+    {
+      "name": "生活智慧",
+      "description": "其他偏综合、难以归入单一专题，但仍属于通用人生建议的内容。",
+      "subcategories": [
+        { "name": "处世原则", "description": "泛化的做人做事原则。" },
+        { "name": "问题处理", "description": "面对复杂问题时的通用思路。" },
+        { "name": "综合建议", "description": "跨主题、难以拆分到单一领域的建议。" }
+      ]
+    }
+  ]
+}

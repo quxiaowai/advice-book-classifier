@@ -1,0 +1,10 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+data/
+output/
+*.log
+*.tmp
+*.bak
+宝贵的人生建议*.txt
